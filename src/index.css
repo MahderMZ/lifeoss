@@ -1,0 +1,87 @@
+
+@import "tailwindcss";
+
+/* =================================
+   LifeOS Premium Design System
+================================= */
+
+:root {
+  --life-black: #000000;
+  --life-charcoal: #242424;
+  --life-card: #181818;
+  --life-card-hover: #2b2b2b;
+  --life-cream: #F5E9DC;
+  --life-muted: #A8A29E;
+  --life-rose: #E8798F;
+  --life-gold: #D6AD62;
+  --life-border: #38332F;
+}
+
+/* Smooth transitions */
+* {
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+/* =================================
+   DARK MODE
+================================= */
+
+html:not(.light) body {
+  background: var(--life-black);
+  color: var(--life-cream);
+  color-scheme: dark;
+}
+
+/* =================================
+   LIGHT MODE
+================================= */
+
+html.light {
+  color-scheme: light;
+}
+
+html.light body {
+  background: #F8F6F3;
+  color: #292524;
+}
+
+/* Existing Tailwind backgrounds */
+html.light .bg-black {
+  background-color: #F8F6F3;
+}
+
+html.light .bg-neutral-950,
+html.light .bg-slate-900 {
+  background-color: #FFFFFF;
+}
+
+html.light .bg-neutral-900,
+html.light .bg-slate-800 {
+  background-color: #F0ECE7;
+}
+
+/* Existing text */
+html.light .text-white {
+  color: #292524;
+}
+
+html.light .text-neutral-300,
+html.light .text-neutral-400,
+html.light .text-neutral-500,
+html.light .text-slate-300,
+html.light .text-slate-400 {
+  color: #78716C;
+}
+
+/* Existing borders */
+html.light .border-neutral-800,
+html.light .border-neutral-700,
+html.light .border-slate-800,
+html.light .border-slate-700 {
+  border-color: #E7E0D9;
+}
+
+/* Rose and gold remain accent colors */
